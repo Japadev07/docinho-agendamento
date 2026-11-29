@@ -17,21 +17,21 @@ recreadores, mostra a agenda, sinaliza conflitos de escala, acompanha valores
 docinho/
 ├── README.md
 ├── pyproject.toml / requirements.txt
-├── principal.py                  # atalho para iniciar o sistema
+├── principal.py                  
 ├── src/docinho/
-│   ├── modelos/                  # classes do Diagrama de Classes (POO)
+│   ├── modelos/                  
 │   │   ├── contratante.py  recreador.py  festa.py
 │   │   ├── pagamento.py (RegistroPagamento)  lembrete.py  detalhes.py (DetalhesComplementares)
 │   │   └── base.py (classe abstrata)  enumeracoes.py  faixa_etaria.py  atividade.py  dimensionamento.py
-│   ├── servicos/                 # regras de negócio e casos de uso
+│   ├── servicos/                 
 │   │   ├── servico_contratante.py  servico_recreador.py  servico_festa.py
 │   │   ├── servico_escala.py  servico_financeiro.py  servico_lembrete.py
 │   │   └── regras_aviso.py (polimorfismo)  servico_agenda.py  servico_resumo.py
-│   ├── persistencia/             # repositórios JSON/memória, armazenamento e transações
-│   ├── sistema.py                # fachada que monta os serviços
-│   └── menu.py                   # menu em português
-├── tests/                        # suíte pytest (modelos, serviços, persistência, menu)
-├── dados/dados_iniciais.json     # carga inicial
+│   ├── persistencia/             
+│   ├── sistema.py                
+│   └── menu.py                  
+├── tests/                        
+├── dados/dados_iniciais.json    
 ├── scripts/carga_inicial.py
 └── documentos/RASTREABILIDADE.md # UML → código, requisitos → testes, alterações justificadas
 ```
