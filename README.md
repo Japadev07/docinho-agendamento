@@ -11,56 +11,6 @@ O sistema é de uso interno pela gestora (Bruna): cadastra contratantes, festas 
 recreadores, mostra a agenda, sinaliza conflitos de escala, acompanha valores
 (sem processar pagamentos) e organiza os avisos (o envio pelo WhatsApp é manual).
 
-## Requisitos
-
-* Python 3.9 ou superior (testado com 3.13).
-* Nenhuma dependência para executar o sistema (só a biblioteca padrão).
-* `pytest` para rodar os testes.
-
-## Instalação
-
-```bash
-# 1) (opcional, recomendado) criar o ambiente virtual
-python -m venv .venv
-.venv\Scripts\activate          # Windows
-# source .venv/bin/activate     # Linux / macOS
-
-# 2) instalar as dependências de teste
-pip install -r requirements.txt
-```
-
-Não é preciso instalar o pacote para usar: `principal.py` e os testes já encontram a pasta `src/`.
-Se preferir instalar, use `pip install -e ".[dev]"` (cria também o comando `docinho`).
-
-## Como iniciar a aplicação
-
-```bash
-python principal.py                  # abre o menu; dados em dados/docinho.json
-python principal.py --dados outro.json
-python -m docinho                    # equivalente, se o pacote estiver instalado
-```
-
-Os dados ficam em `dados/docinho.json` (criado no primeiro uso). Também é possível
-escolher o arquivo com a variável de ambiente `DOCINHO_DADOS`.
-
-### Carga inicial (dados de demonstração)
-
-```bash
-python scripts/carga_inicial.py            # cria dados/docinho.json com 6 recreadores, 3 contratantes e 3 festas
-python scripts/carga_inicial.py --forcar   # apaga e recria do zero
-```
-
-A carga usa `dados/dados_iniciais.json` (dados fictícios; as datas das festas são relativas ao dia da execução).
-
-## Como executar os testes
-
-```bash
-python -m pytest
-```
-
-Todos os testes devem passar (233 testes, cobertura de ~96% do código-fonte).
-Para ver a cobertura: `pip install coverage` e `coverage run --source=src/docinho -m pytest` seguido de `coverage report -m`.
-
 ## Estrutura do projeto
 
 ```
